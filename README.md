@@ -1,24 +1,24 @@
 # Project Explorer catalog (~110 slugs, grouped)
 
-**Created by Devin B. Royal**
+Created by Devin B. Royal
 
 Copyright © 2026 Devin B. Royal. All Rights Reserved.
 
-Project Explorer catalog (~110 slugs, grouped) is a JAVA1KIND™ github-classified project (e not ready) created by Devin B. Royal.
+## Proprietary source snapshot
 
-Live: https://java1kind.xyz/projects.html ; sitemap /projects/<slug>
+This repository contains proprietary JAVA1KIND™ source code created by Devin B. Royal. Publication of this source does not grant a licence to use, copy, modify, distribute, or create derivative works, except where a separate licence file in this repository expressly grants those rights.
 
-- Creator / copyright holder: **Devin B. Royal**
-- Brand: JAVA1KIND™
-- Website: https://java1kind.xyz
-- Registry ID: J1K-0136
-- Status: Unknown
+Repository visibility at publication: **public**.
 
-This repository is a public showcase and registry record. Source code is
-proprietary and is not published here unless Devin B. Royal expressly
-releases it. No licence is granted by viewing this repository. For
-licensing, evaluation, or partnership inquiries, use https://java1kind.xyz.
+### Included source components
+
+- `projects.html` — source component `java1kind-site-v2/projects.html` (1 files)
+- `projects.json` — source component `java1kind-site-v2/projects/projects.json` (1 files)
+
+Runtime state, credentials, private keys, environment files, dependency directories, databases, logs, backups, and generated build caches were excluded from this snapshot.
 
 ---
 
-Created by Devin B. Royal. Copyright © 2026 Devin B. Royal. All Rights Reserved.
+Created by Devin B. Royal
+
+Copyright © 2026 Devin B. Royal. All Rights Reserved.
